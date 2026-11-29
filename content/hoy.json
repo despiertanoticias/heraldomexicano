@@ -1,6 +1,6 @@
 {
-  "fecha": "Sábado 28 de noviembre de 2026",
-  "actualizado": "18:45 h",
+  "fecha": "Domingo 29 de noviembre de 2026",
+  "actualizado": "06:55 h",
   "dato": {
     "cifra": "2.9%",
     "texto": "fue la tasa de desocupación en el tercer trimestre de 2026, su nivel más alto desde 2024.",
@@ -12,7 +12,7 @@
     {
       "nombre": "Dólar (cierre)",
       "valor": "$19.67",
-      "detalle": "Viernes 27 (Banxico): el peso gana 0.25% en el día, pero pierde 2.7% (51 centavos) en la semana",
+      "detalle": "Viernes 27: el peso gana 0.25% en el día, pero pierde 2.7% (51 centavos) en la semana; FIX de Banxico: 19.6598",
       "tendencia": "baja",
       "nota": "2026-11-28-el-peso-cierra-su-segunda-semana-de-perdidas-cae-2-7-51-centavos-pese"
     },

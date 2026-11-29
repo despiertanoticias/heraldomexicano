@@ -1,0 +1,18 @@
+{
+  "titulo": "Reportan un hackeo a la plataforma en la nube de la Fuerza Aérea de EU",
+  "seccion": "tecnologia",
+  "fecha": "2026-11-29T06:47",
+  "resumen": "NBC News y CBS News informaron de una intrusión en Cloud One, la plataforma de cómputo en la nube de la Fuerza Aérea de Estados Unidos; no se sabe cuándo ocurrió ni qué datos se vieron afectados. La Fuerza Aérea no comentó y el contratista principal, Leidos, declinó hablar. Se suma a intrusiones recientes en sistemas del FBI, la CIA y la Oficina del Director de Inteligencia Nacional.",
+  "cuerpo": "",
+  "imagen_tema": "tech",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "El Universal (Yahoo Noticias)",
+      "enlace": "https://es-us.noticias.yahoo.com/reportan-hackeo-plataforma-inform%C3%A1tica-fuerza-060000714.html"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}
