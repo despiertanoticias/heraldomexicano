@@ -1,6 +1,6 @@
 {
-  "fecha": "Domingo 29 de noviembre de 2026",
-  "actualizado": "19:05 h",
+  "fecha": "Lunes 30 de noviembre de 2026",
+  "actualizado": "07:20 h",
   "dato": {
     "cifra": "2.9%",
     "texto": "fue la tasa de desocupación en el tercer trimestre de 2026, su nivel más alto desde 2024.",
@@ -10,18 +10,16 @@
   },
   "indicadores": [
     {
-      "nombre": "Dólar (cierre)",
-      "valor": "$19.67",
-      "detalle": "Viernes 27: el peso gana 0.25% en el día, pero pierde 2.7% (51 centavos) en la semana; FIX de Banxico: 19.6598",
-      "tendencia": "baja",
-      "nota": "2026-11-28-el-peso-cierra-su-segunda-semana-de-perdidas-cae-2-7-51-centavos-pese"
+      "nombre": "Dólar (apertura)",
+      "valor": "$19.72",
+      "detalle": "Lunes 30: el peso abre con depreciación de 0.33% frente al cierre previo de 19.65; FIX del viernes: 19.6598",
+      "tendencia": "sube"
     },
     {
       "nombre": "Petróleo Brent",
-      "valor": "95.44 USD",
-      "detalle": "Viernes 27: -1.2%; WTI en 83.08 (-0.7%)",
-      "tendencia": "baja",
-      "nota": "2026-11-27-el-brent-baja-1-2-a-95-44-dolares-pero-termina-la-semana-al-alza-por-r"
+      "valor": "96.40 USD",
+      "detalle": "Lunes 30 (contrato enero): cerca de +1% tras la reunión de la OPEP+; WTI en 83.23 (+0.18%)",
+      "tendencia": "sube"
     },
     {
       "nombre": "S&P/BMV IPC",
