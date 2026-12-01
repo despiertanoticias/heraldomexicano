@@ -1,0 +1,22 @@
+{
+  "titulo": "Anthropic retrasa hasta enero el entrenamiento de su siguiente modelo y pide una ley de pausas para la industria",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-01T06:25",
+  "resumen": "Dario Amodei anunció que la empresa pospondrá al menos seis semanas el preentrenamiento de su próximo modelo y fijará de forma voluntaria una espera de 14 días antes de que un modelo nuevo ayude a mejorar a sus sucesores. Propuso una ley que obligue a toda la industria a periodos de espera de 60 a 90 días.",
+  "cuerpo": "",
+  "imagen_tema": "tech",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "10 Things",
+      "enlace": "https://www.10things.news/p/10-things-global-news-1st-december-21e"
+    },
+    {
+      "medio": "MacRumors",
+      "enlace": "https://www.macrumors.com/2026/11/30/anthropic-ai-development-delay/"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}
