@@ -1,6 +1,6 @@
 {
   "fecha": "Lunes 30 de noviembre de 2026",
-  "actualizado": "07:20 h",
+  "actualizado": "18:50 h",
   "dato": {
     "cifra": "2.9%",
     "texto": "fue la tasa de desocupación en el tercer trimestre de 2026, su nivel más alto desde 2024.",
@@ -10,10 +10,11 @@
   },
   "indicadores": [
     {
-      "nombre": "Dólar (apertura)",
-      "valor": "$19.72",
-      "detalle": "Lunes 30: el peso abre con depreciación de 0.33% frente al cierre previo de 19.65; FIX del viernes: 19.6598",
-      "tendencia": "sube"
+      "nombre": "Dólar (cierre)",
+      "valor": "$19.66",
+      "detalle": "Lunes 30: +0.05% frente al cierre previo de 19.65; el dólar sube 2.53% en la semana",
+      "tendencia": "sube",
+      "nota": "2026-11-30-el-peso-cierra-noviembre-en-19-66-por-dolar-practicamente-sin-cambio-e"
     },
     {
       "nombre": "Petróleo Brent",
@@ -23,17 +24,17 @@
     },
     {
       "nombre": "S&P/BMV IPC",
-      "valor": "71,657.88",
-      "detalle": "Viernes 27: +1.85%; +4.41% en la semana",
+      "valor": "71,948",
+      "detalle": "Lunes 30: +0.40%; +3.11% en noviembre y +11.78% en 2026",
       "tendencia": "sube",
-      "nota": "2026-11-27-la-bolsa-mexicana-sube-1-85-y-cierra-la-semana-con-una-ganancia-de-4-4"
+      "nota": "2026-11-30-la-bolsa-mexicana-sube-0-40-y-cierra-noviembre-con-una-ganancia-de-3-1"
     },
     {
-      "nombre": "Balanza comercial (octubre)",
-      "valor": "+298.2 mdd",
-      "detalle": "Inegi: exportaciones +30.2%; superávit de 9,552.5 mdd en enero-octubre",
-      "tendencia": "sube",
-      "nota": "2026-11-28-mexico-vuelve-al-superavit-comercial-en-octubre-298-millones-de-dolare"
+      "nombre": "Ingresos públicos (ene-oct)",
+      "valor": "6.9 billones",
+      "detalle": "Hacienda: -1.7% real anual; ISR -4.6%; IEPS a combustibles -54.3% en octubre",
+      "tendencia": "baja",
+      "nota": "2026-11-30-los-ingresos-del-sector-publico-caen-1-7-real-a-octubre-el-isr-retroce"
     }
   ]
 }
