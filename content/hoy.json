@@ -1,6 +1,6 @@
 {
-  "fecha": "Martes 1 de diciembre de 2026",
-  "actualizado": "18:59 h",
+  "fecha": "Miércoles 2 de diciembre de 2026",
+  "actualizado": "07:20 h",
   "dato": {
     "cifra": "2.9%",
     "texto": "fue la tasa de desocupación en el tercer trimestre de 2026, su nivel más alto desde 2024.",
@@ -31,11 +31,11 @@
       "nota": "2026-12-01-la-bolsa-mexicana-retrocede-0-15-en-el-primer-dia-de-diciembre-por-tom"
     },
     {
-      "nombre": "Inversión pública (oct)",
-      "valor": "87,737 mdp",
-      "detalle": "Hacienda: +31.2% real anual, quinto mes al alza; +10.4% en enero-octubre",
+      "nombre": "Remesas (oct)",
+      "valor": "6,069 mdd",
+      "detalle": "Banxico: +6.3% anual, mayor alza en 26 meses; 53,255 mdd en enero-octubre (+2.6%)",
       "tendencia": "sube",
-      "nota": "2026-12-01-la-inversion-fisica-del-sector-publico-sube-31-2-real-en-octubre-y-sum"
+      "nota": "2026-12-02-las-remesas-suben-6-3-en-octubre-y-suman-6-069-millones-de-dolares-su"
     }
   ]
 }

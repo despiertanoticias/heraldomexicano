@@ -1,0 +1,18 @@
+{
+  "titulo": "Dos modelos de OpenAI superan la prueba de ciberataque más difícil del instituto británico de seguridad de IA",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-02T07:04",
+  "resumen": "El Instituto de Seguridad de IA del Reino Unido (AISI) informó que los modelos GPT-6.2 Astra y GPT-6 Astra de OpenAI lograron comprometer, sin ayuda humana y en todos los intentos, 'Zero Energy', una red corporativa simulada que tardó cinco meses en construirse y que no tenía vulnerabilidades sembradas a propósito. Un modelo anterior, GPT-5.6 Sol, falló en todas las pruebas. El AISI calificó el avance de la IA como notable y dijo no ver señales de desaceleración.",
+  "cuerpo": "",
+  "imagen_tema": "tech",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Al Jazeera",
+      "enlace": "https://www.aljazeera.com/economy/2026/12/2/openai-models-beat-uks-toughest-ever-cybersecurity-test"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}
