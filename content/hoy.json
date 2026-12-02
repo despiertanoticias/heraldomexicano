@@ -1,6 +1,6 @@
 {
   "fecha": "Martes 1 de diciembre de 2026",
-  "actualizado": "06:44 h",
+  "actualizado": "18:59 h",
   "dato": {
     "cifra": "2.9%",
     "texto": "fue la tasa de desocupación en el tercer trimestre de 2026, su nivel más alto desde 2024.",
@@ -11,30 +11,31 @@
   "indicadores": [
     {
       "nombre": "Dólar (cierre)",
-      "valor": "$19.66",
-      "detalle": "Lunes 30: +0.05% frente al cierre previo de 19.65; el dólar sube 2.53% en la semana",
-      "tendencia": "sube",
-      "nota": "2026-11-30-el-peso-cierra-noviembre-en-19-66-por-dolar-practicamente-sin-cambio-e"
+      "valor": "$19.65",
+      "detalle": "Martes 1: -0.23% frente al cierre previo de 19.69 (Dow Jones); +1.22% en la semana",
+      "tendencia": "baja",
+      "nota": "2026-12-01-el-peso-arranca-diciembre-con-ganancia-cierra-en-19-65-por-dolar"
     },
     {
       "nombre": "Petróleo Brent",
-      "valor": "96.40 USD",
-      "detalle": "Lunes 30 (contrato enero): cerca de +1% tras la reunión de la OPEP+; WTI en 83.23 (+0.18%)",
-      "tendencia": "sube"
+      "valor": "94.54 USD",
+      "detalle": "Martes 1: +4.31% desde 90.63, tras el reporte de petroleros atacados con minas en Ormuz",
+      "tendencia": "sube",
+      "nota": "2026-12-01-iran-reporta-dos-petroleros-incendiados-por-minas-en-ormuz-el-brent-su"
     },
     {
       "nombre": "S&P/BMV IPC",
-      "valor": "71,948",
-      "detalle": "Lunes 30: +0.40%; +3.11% en noviembre y +11.78% en 2026",
-      "tendencia": "sube",
-      "nota": "2026-11-30-la-bolsa-mexicana-sube-0-40-y-cierra-noviembre-con-una-ganancia-de-3-1"
+      "valor": "71,842",
+      "detalle": "Martes 1: -0.15%; FTSE BIVA -0.27% a 1,462.65",
+      "tendencia": "baja",
+      "nota": "2026-12-01-la-bolsa-mexicana-retrocede-0-15-en-el-primer-dia-de-diciembre-por-tom"
     },
     {
-      "nombre": "Ingresos públicos (ene-oct)",
-      "valor": "6.9 billones",
-      "detalle": "Hacienda: -1.7% real anual; ISR -4.6%; IEPS a combustibles -54.3% en octubre",
-      "tendencia": "baja",
-      "nota": "2026-11-30-los-ingresos-del-sector-publico-caen-1-7-real-a-octubre-el-isr-retroce"
+      "nombre": "Inversión pública (oct)",
+      "valor": "87,737 mdp",
+      "detalle": "Hacienda: +31.2% real anual, quinto mes al alza; +10.4% en enero-octubre",
+      "tendencia": "sube",
+      "nota": "2026-12-01-la-inversion-fisica-del-sector-publico-sube-31-2-real-en-octubre-y-sum"
     }
   ]
 }

@@ -1,0 +1,18 @@
+{
+  "titulo": "Google DeepMind presenta CellGemma, una IA abierta para buscar fármacos contra el cáncer",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-01T18:40",
+  "resumen": "El modelo, basado en Gemma 4 y entrenado con datos de más de 564 millones de estados celulares, analizó unos 20,000 genes y 15,000 compuestos para hallar fármacos que hacen a las células tumorales más visibles a las terapias CAR T. En pruebas de laboratorio con cáncer de tiroides algunos compuestos funcionaron, aunque aún no se ha probado en animales ni pacientes. Puede ejecutarse en una sola GPU.",
+  "cuerpo": "",
+  "imagen_tema": "tech",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Infobae",
+      "enlace": "https://www.infobae.com/tecno/2026/12/01/cellgemma-la-nueva-ia-de-google-que-ayuda-a-identificar-farmacos-para-combatir-el-cancer/"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}
