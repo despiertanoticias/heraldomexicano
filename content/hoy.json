@@ -1,6 +1,6 @@
 {
   "fecha": "Miércoles 2 de diciembre de 2026",
-  "actualizado": "07:20 h",
+  "actualizado": "18:55 h",
   "dato": {
     "cifra": "2.9%",
     "texto": "fue la tasa de desocupación en el tercer trimestre de 2026, su nivel más alto desde 2024.",
@@ -11,31 +11,31 @@
   "indicadores": [
     {
       "nombre": "Dólar (cierre)",
-      "valor": "$19.65",
-      "detalle": "Martes 1: -0.23% frente al cierre previo de 19.69 (Dow Jones); +1.22% en la semana",
+      "valor": "$19.52",
+      "detalle": "Miércoles 2: -0.72% frente al cierre previo de 19.66 (Dow Jones); Banxico: 19.53",
       "tendencia": "baja",
-      "nota": "2026-12-01-el-peso-arranca-diciembre-con-ganancia-cierra-en-19-65-por-dolar"
+      "nota": "2026-12-02-la-bolsa-mexicana-marca-record-historico-el-ipc-sube-0-55-y-cierra-en"
     },
     {
       "nombre": "Petróleo Brent",
-      "valor": "94.54 USD",
-      "detalle": "Martes 1: +4.31% desde 90.63, tras el reporte de petroleros atacados con minas en Ormuz",
+      "valor": "95.33 USD",
+      "detalle": "Miércoles 2 (contrato a febrero): +0.57%, por nuevos incidentes con buques en Ormuz",
       "tendencia": "sube",
-      "nota": "2026-12-01-iran-reporta-dos-petroleros-incendiados-por-minas-en-ormuz-el-brent-su"
+      "nota": "2026-12-02-el-brent-sube-a-95-33-dolares-tras-nuevos-incidentes-con-petroleros-en"
     },
     {
       "nombre": "S&P/BMV IPC",
-      "valor": "71,842",
-      "detalle": "Martes 1: -0.15%; FTSE BIVA -0.27% a 1,462.65",
-      "tendencia": "baja",
-      "nota": "2026-12-01-la-bolsa-mexicana-retrocede-0-15-en-el-primer-dia-de-diciembre-por-tom"
+      "valor": "72,078",
+      "detalle": "Miércoles 2: +0.55%, nuevo máximo histórico de cierre; +12.26% en el año",
+      "tendencia": "sube",
+      "nota": "2026-12-02-la-bolsa-mexicana-marca-record-historico-el-ipc-sube-0-55-y-cierra-en"
     },
     {
-      "nombre": "Remesas (oct)",
-      "valor": "6,069 mdd",
-      "detalle": "Banxico: +6.3% anual, mayor alza en 26 meses; 53,255 mdd en enero-octubre (+2.6%)",
+      "nombre": "PIB 2026 (expectativa)",
+      "valor": "1.9%",
+      "detalle": "Encuesta Banxico de noviembre: sube desde 1.5%; inflación esperada al cierre, 4%",
       "tendencia": "sube",
-      "nota": "2026-12-02-las-remesas-suben-6-3-en-octubre-y-suman-6-069-millones-de-dolares-su"
+      "nota": "2026-12-02-analistas-elevan-a-1-9-el-crecimiento-esperado-para-2026-pero-preven-i"
     }
   ]
 }
