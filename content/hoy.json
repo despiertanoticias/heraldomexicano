@@ -1,6 +1,6 @@
 {
-  "fecha": "Jueves 3 de diciembre de 2026",
-  "actualizado": "18:55 h",
+  "fecha": "Viernes 4 de diciembre de 2026",
+  "actualizado": "07:00 h",
   "dato": {
     "cifra": "2.9%",
     "texto": "fue la tasa de desocupación en el tercer trimestre de 2026, su nivel más alto desde 2024.",
@@ -12,14 +12,14 @@
     {
       "nombre": "Dólar (cierre)",
       "valor": "$19.71",
-      "detalle": "Jueves 3: el peso pierde 0.92% frente al cierre previo de 19.53 (Banxico)",
+      "detalle": "Cierre del jueves 3 (Banxico); el viernes abre cerca de 19.85",
       "tendencia": "sube",
-      "nota": "2026-12-03-el-peso-cae-0-92-y-cierra-en-19-71-por-dolar-la-bolsa-mexicana-baja-0"
+      "nota": "2026-12-04-el-dolar-abre-el-viernes-en-torno-a-19-85-pesos-el-peso-suma-dos-dias"
     },
     {
       "nombre": "Petróleo Brent",
-      "valor": "93.24 USD",
-      "detalle": "Jueves 3 (intradía): -2.19% por cuarto aumento seguido de inventarios en EU; WTI en 84.94",
+      "valor": "92.94 USD",
+      "detalle": "Cierre del jueves 3: -2.51% por expectativas de exceso de oferta; inventarios de EU suben 3.3 millones de barriles",
       "tendencia": "baja",
       "nota": "2026-12-03-el-brent-baja-mas-de-2-y-ronda-93-dolares-por-cuarto-aumento-seguido-d"
     },
@@ -31,11 +31,11 @@
       "nota": "2026-12-03-el-peso-cae-0-92-y-cierra-en-19-71-por-dolar-la-bolsa-mexicana-baja-0"
     },
     {
-      "nombre": "Cuota máx. débito",
-      "valor": "$10.80",
-      "detalle": "Nuevo tope por operación hacia 2029 (hoy 13.50); crédito bajará a 1.30%",
+      "nombre": "Kospi (Seúl)",
+      "valor": "5,241.55",
+      "detalle": "Viernes 4: -5.01% por temores sobre la IA; el Nikkei cae 2.7%",
       "tendencia": "baja",
-      "nota": "2026-12-03-banxico-y-la-cnbv-bajan-las-cuotas-por-pagos-con-tarjeta-las-terminale"
+      "nota": "2026-12-04-bolsas-de-asia-se-desploman-el-kospi-cae-5-por-temores-sobre-la-ia-y-l"
     }
   ]
 }
