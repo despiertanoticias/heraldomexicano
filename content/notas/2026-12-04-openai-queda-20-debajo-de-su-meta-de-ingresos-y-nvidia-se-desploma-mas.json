@@ -1,0 +1,22 @@
+{
+  "titulo": "OpenAI queda 20% debajo de su meta de ingresos y Nvidia se desploma más de 8% en Wall Street",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-04T18:30",
+  "resumen": "The Wall Street Journal reportó que OpenAI cerró noviembre con unos 50,000 millones de dólares de ingresos anualizados, sin cambios frente a septiembre y cerca de 20% por debajo de su objetivo del trimestre. El mismo día, Nvidia cayó más de 8% ante reportes de que podría retrasar la entrega de su informe trimestral a la SEC; según Forbes, la fortuna de Jensen Huang bajó más de 11,200 millones de dólares en la jornada.",
+  "cuerpo": "",
+  "imagen_tema": "tech",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Infobae",
+      "enlace": "https://www.infobae.com/tecno/2026/12/04/openai-no-cumple-su-meta-de-ingresos-del-cuarto-trimestre-y-las-acciones-tecnologicas-caen/"
+    },
+    {
+      "medio": "Infobae",
+      "enlace": "https://www.infobae.com/economia/finanzas-y-negocios/2026/12/04/nvidia-cayo-mas-de-8-ante-la-posible-demora-de-un-informe-financiero-y-jensen-huang-perdio-usd-11200-millones-de-su-patrimonio-en-un-dia/"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}

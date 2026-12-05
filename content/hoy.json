@@ -1,6 +1,6 @@
 {
   "fecha": "Viernes 4 de diciembre de 2026",
-  "actualizado": "07:00 h",
+  "actualizado": "18:55 h",
   "dato": {
     "cifra": "2.9%",
     "texto": "fue la tasa de desocupación en el tercer trimestre de 2026, su nivel más alto desde 2024.",
@@ -11,31 +11,31 @@
   "indicadores": [
     {
       "nombre": "Dólar (cierre)",
-      "valor": "$19.71",
-      "detalle": "Cierre del jueves 3 (Banxico); el viernes abre cerca de 19.85",
+      "valor": "$19.80",
+      "detalle": "Viernes 4: el peso se deprecia 0.52%; operó entre 19.66 y 19.86",
       "tendencia": "sube",
-      "nota": "2026-12-04-el-dolar-abre-el-viernes-en-torno-a-19-85-pesos-el-peso-suma-dos-dias"
+      "nota": "2026-12-04-el-peso-cierra-en-19-80-por-dolar-arrastrado-por-la-caida-de-las-tecno"
     },
     {
       "nombre": "Petróleo Brent",
-      "valor": "92.94 USD",
-      "detalle": "Cierre del jueves 3: -2.51% por expectativas de exceso de oferta; inventarios de EU suben 3.3 millones de barriles",
+      "valor": "91.63 USD",
+      "detalle": "Viernes 4: -1.41%; cierra la semana más de 3 dólares abajo",
       "tendencia": "baja",
-      "nota": "2026-12-03-el-brent-baja-mas-de-2-y-ronda-93-dolares-por-cuarto-aumento-seguido-d"
+      "nota": "2026-12-04-el-brent-cae-1-41-y-cierra-la-semana-en-91-63-dolares-por-expectativas"
     },
     {
       "nombre": "S&P/BMV IPC",
-      "valor": "71,732",
-      "detalle": "Jueves 3: -0.48% tras el máximo histórico del miércoles",
+      "valor": "71,646.62",
+      "detalle": "Viernes 4: -0.12%; -0.14% en la semana",
       "tendencia": "baja",
-      "nota": "2026-12-03-el-peso-cae-0-92-y-cierra-en-19-71-por-dolar-la-bolsa-mexicana-baja-0"
+      "nota": "2026-12-04-el-peso-cierra-en-19-80-por-dolar-arrastrado-por-la-caida-de-las-tecno"
     },
     {
-      "nombre": "Kospi (Seúl)",
-      "valor": "5,241.55",
-      "detalle": "Viernes 4: -5.01% por temores sobre la IA; el Nikkei cae 2.7%",
+      "nombre": "Nasdaq",
+      "valor": "24,186.78",
+      "detalle": "Viernes 4: -2.37% por dudas sobre ingresos de la IA; Nvidia cae más de 8%",
       "tendencia": "baja",
-      "nota": "2026-12-04-bolsas-de-asia-se-desploman-el-kospi-cae-5-por-temores-sobre-la-ia-y-l"
+      "nota": "2026-12-04-openai-queda-20-debajo-de-su-meta-de-ingresos-y-nvidia-se-desploma-mas"
     }
   ]
 }
