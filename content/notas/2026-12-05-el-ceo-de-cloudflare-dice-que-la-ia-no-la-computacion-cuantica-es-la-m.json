@@ -1,0 +1,18 @@
+{
+  "titulo": "El CEO de Cloudflare dice que la IA, no la computación cuántica, es la mayor amenaza para el cifrado en internet",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-05T18:36",
+  "resumen": "Matthew Prince afirmó en una entrevista con Fortune que la inteligencia artificial podría llevar a descubrimientos matemáticos que obliguen a cambiar la criptografía. La NSA, CISA y la oficina de ciberseguridad de la Casa Blanca informaron que empresas de IA reportaron hallazgos sobre algunos sistemas de cifrado, aunque sin una amenaza inmediata. Cloudflare, Amazon, Apple, Google, Microsoft y otras empresas pidieron acelerar la migración a nuevos estándares.",
+  "cuerpo": "",
+  "imagen_tema": "tech",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Infobae",
+      "enlace": "https://infobae.com/tecno/2026/12/05/ceo-de-cloudflare-advierte-que-la-inteligencia-artificial-y-no-la-computacion-cuantica-es-la-mayor-amenaza-para-la-seguridad"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}
