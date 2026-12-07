@@ -1,6 +1,6 @@
 {
-  "fecha": "Domingo 6 de diciembre de 2026",
-  "actualizado": "18:45 h",
+  "fecha": "Lunes 7 de diciembre de 2026",
+  "actualizado": "06:45 h",
   "dato": {
     "cifra": "2.9%",
     "texto": "fue la tasa de desocupación en el tercer trimestre de 2026, su nivel más alto desde 2024.",
@@ -18,10 +18,10 @@
     },
     {
       "nombre": "Petróleo Brent",
-      "valor": "91.63 USD",
-      "detalle": "Viernes 4: -1.41%; cierra la semana más de 3 dólares abajo",
-      "tendencia": "baja",
-      "nota": "2026-12-04-el-brent-cae-1-41-y-cierra-la-semana-en-91-63-dolares-por-expectativas"
+      "valor": "92.50 USD",
+      "detalle": "Lunes 7 (mañana): +0.95% por ataques a petroleros cerca de Fujairah",
+      "tendencia": "sube",
+      "nota": "2026-12-07-ataques-a-cinco-petroleros-cerca-de-fujairah-empujan-al-brent-a-92-50"
     },
     {
       "nombre": "S&P/BMV IPC",
