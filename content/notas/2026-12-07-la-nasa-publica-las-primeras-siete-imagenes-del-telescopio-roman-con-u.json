@@ -1,0 +1,22 @@
+{
+  "titulo": "La NASA publica las primeras siete imágenes del telescopio Roman, con un campo 100 veces mayor que el del Hubble",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-07T18:21",
+  "resumen": "La NASA presentó en San Francisco las primeras siete imágenes del telescopio espacial Nancy Grace Roman, lanzado el 30 de agosto, entre ellas la nebulosa de Carina, la Gran Nube de Magallanes, la nebulosa de Orión y un mosaico del centro de la Vía Láctea con unos 300 millones de estrellas. Su cámara de casi 300 megapíxeles capta en cada toma un área 100 veces más grande que el Hubble. Los datos serán públicos el 8 de diciembre y las operaciones científicas comenzarán a inicios de enero.",
+  "cuerpo": "",
+  "imagen_tema": "tech",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Astronomy",
+      "enlace": "https://www.astronomy.com/science/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+    },
+    {
+      "medio": "NASA",
+      "enlace": "https://science.nasa.gov/mission/roman-space-telescope/first-images/"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}

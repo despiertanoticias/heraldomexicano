@@ -1,6 +1,6 @@
 {
   "fecha": "Lunes 7 de diciembre de 2026",
-  "actualizado": "06:45 h",
+  "actualizado": "18:40 h",
   "dato": {
     "cifra": "2.9%",
     "texto": "fue la tasa de desocupación en el tercer trimestre de 2026, su nivel más alto desde 2024.",
@@ -11,31 +11,31 @@
   "indicadores": [
     {
       "nombre": "Dólar (cierre)",
-      "valor": "$19.80",
-      "detalle": "Viernes 4: el peso se deprecia 0.52%; operó entre 19.66 y 19.86",
+      "valor": "$19.82",
+      "detalle": "Lunes 7: el peso se deprecia 0.24%; tercera sesión a la baja, a la espera de la Fed",
       "tendencia": "sube",
-      "nota": "2026-12-04-el-peso-cierra-en-19-80-por-dolar-arrastrado-por-la-caida-de-las-tecno"
+      "nota": "2026-12-07-el-peso-cierra-en-19-82-por-dolar-y-hila-tres-sesiones-a-la-baja-antes"
     },
     {
       "nombre": "Petróleo Brent",
-      "valor": "92.50 USD",
-      "detalle": "Lunes 7 (mañana): +0.95% por ataques a petroleros cerca de Fujairah",
-      "tendencia": "sube",
-      "nota": "2026-12-07-ataques-a-cinco-petroleros-cerca-de-fujairah-empujan-al-brent-a-92-50"
+      "valor": "89.55 USD",
+      "detalle": "Lunes 7: cierra debajo de los 91.53 del viernes; WTI baja 1.88% a 81.59",
+      "tendencia": "baja",
+      "nota": "2026-12-07-wall-street-cae-tesla-se-hunde-10-tras-romperse-la-fusion-con-spacex-y"
     },
     {
       "nombre": "S&P/BMV IPC",
-      "valor": "71,646.62",
-      "detalle": "Viernes 4: -0.12%; -0.14% en la semana",
+      "valor": "70,972.50",
+      "detalle": "Lunes 7: -0.81%; cuarta baja en cinco sesiones",
       "tendencia": "baja",
-      "nota": "2026-12-04-el-peso-cierra-en-19-80-por-dolar-arrastrado-por-la-caida-de-las-tecno"
+      "nota": "2026-12-07-la-bolsa-mexicana-cae-0-81-y-cierra-en-70-972-puntos-orbia-se-desploma"
     },
     {
       "nombre": "Nasdaq",
-      "valor": "24,186.78",
-      "detalle": "Viernes 4: -2.37% por dudas sobre ingresos de la IA; Nvidia cae más de 8%",
+      "valor": "23,826",
+      "detalle": "Lunes 7: -1.49%; Tesla cae 10% y Nvidia 5.7%",
       "tendencia": "baja",
-      "nota": "2026-12-04-openai-queda-20-debajo-de-su-meta-de-ingresos-y-nvidia-se-desploma-mas"
+      "nota": "2026-12-07-wall-street-cae-tesla-se-hunde-10-tras-romperse-la-fusion-con-spacex-y"
     }
   ]
 }
