@@ -1,0 +1,18 @@
+{
+  "titulo": "Nvidia, Microsoft, OpenAI y Notion se alían para que sus agentes de IA compartan datos y contexto",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-08T06:30",
+  "resumen": "Las cuatro empresas anunciaron una iniciativa conjunta para crear estándares comunes que permitan a agentes de inteligencia artificial de distintas compañías compartir contexto, como habilidades, complementos e instrucciones. La idea surgió de Notion; adoptarán y ampliarán estándares existentes como MCP y AGENTS.md y desarrollarán otros donde no existan. Las compañías que no participen podrán sumarse a la compatibilidad mediante una API.",
+  "cuerpo": "",
+  "imagen_tema": "tech",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Infobae",
+      "enlace": "https://www.infobae.com/america/agencias/2026/12/08/nvidia-microsoft-notion-y-openai-se-alian-para-que-sus-agentes-de-ia-compartan-datos-y-sean-mas-utiles/"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}
