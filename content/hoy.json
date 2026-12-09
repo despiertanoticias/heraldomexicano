@@ -1,6 +1,6 @@
 {
   "fecha": "Martes 8 de diciembre de 2026",
-  "actualizado": "06:50 h",
+  "actualizado": "18:59 h",
   "dato": {
     "cifra": "2.9%",
     "texto": "fue la tasa de desocupación en el tercer trimestre de 2026, su nivel más alto desde 2024.",
@@ -11,31 +11,31 @@
   "indicadores": [
     {
       "nombre": "Dólar (cierre)",
-      "valor": "$19.82",
-      "detalle": "Lunes 7: el peso se deprecia 0.24%; tercera sesión a la baja, a la espera de la Fed",
+      "valor": "$19.88",
+      "detalle": "Martes 8: el peso se deprecia 0.28% (Banxico); cuarta sesión a la baja antes de la Fed",
       "tendencia": "sube",
-      "nota": "2026-12-07-el-peso-cierra-en-19-82-por-dolar-y-hila-tres-sesiones-a-la-baja-antes"
+      "nota": "2026-12-08-el-peso-cierra-en-19-88-por-dolar-y-suma-cuatro-sesiones-de-perdidas"
     },
     {
       "nombre": "Petróleo Brent",
-      "valor": "89.55 USD",
-      "detalle": "Lunes 7: cierra debajo de los 91.53 del viernes; WTI baja 1.88% a 81.59",
-      "tendencia": "baja",
-      "nota": "2026-12-07-wall-street-cae-tesla-se-hunde-10-tras-romperse-la-fusion-con-spacex-y"
+      "valor": "90.60 USD",
+      "detalle": "Martes 8: +0.79% por ataques en Ormuz; WTI sube 0.65% a 82.12",
+      "tendencia": "sube",
+      "nota": "2026-12-08-wall-street-rebota-con-la-tecnologia-y-el-brent-vuelve-a-90-dolares-po"
     },
     {
       "nombre": "S&P/BMV IPC",
-      "valor": "70,972.50",
-      "detalle": "Lunes 7: -0.81%; cuarta baja en cinco sesiones",
+      "valor": "70,871.57",
+      "detalle": "Martes 8: -0.14%; quinta baja en seis sesiones",
       "tendencia": "baja",
-      "nota": "2026-12-07-la-bolsa-mexicana-cae-0-81-y-cierra-en-70-972-puntos-orbia-se-desploma"
+      "nota": "2026-12-08-la-bolsa-mexicana-cede-0-14-y-cierra-en-70-871-puntos-carso-sube-y-gap"
     },
     {
       "nombre": "Nasdaq",
-      "valor": "23,826",
-      "detalle": "Lunes 7: -1.49%; Tesla cae 10% y Nvidia 5.7%",
-      "tendencia": "baja",
-      "nota": "2026-12-07-wall-street-cae-tesla-se-hunde-10-tras-romperse-la-fusion-con-spacex-y"
+      "valor": "24,026",
+      "detalle": "Martes 8: +0.84%; rebote de las tecnológicas antes de la Fed",
+      "tendencia": "sube",
+      "nota": "2026-12-08-wall-street-rebota-con-la-tecnologia-y-el-brent-vuelve-a-90-dolares-po"
     }
   ]
 }

@@ -1,0 +1,22 @@
+{
+  "titulo": "The New York Times demanda a SpaceX por entrenar a Grok con millones de sus artículos",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-08T18:40",
+  "resumen": "El diario neoyorquino presentó ante un tribunal federal del norte de California una demanda por violación de derechos de autor contra SpaceX Super Intelligence, filial de SpaceX que desarrolla el chatbot Grok. Acusa que la empresa usó sin permiso millones de sus textos para entrenar el modelo y que este reproduce artículos de pago. Pide una indemnización, una orden permanente y la destrucción de los modelos y datos entrenados con su material; SpaceX no respondió de inmediato.",
+  "cuerpo": "",
+  "imagen_tema": "tech",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "TheWrap",
+      "enlace": "https://www.thewrap.com/industry-news/public-policy-legal/new-york-times-elon-musk-spacex-grok-copyright-lawsuit/"
+    },
+    {
+      "medio": "Variety",
+      "enlace": "https://variety.com/2026/digital/news/new-york-times-sues-elon-musk-spacex-grok-ai-1236968962/"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}
