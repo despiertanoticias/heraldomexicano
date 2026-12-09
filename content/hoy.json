@@ -1,12 +1,12 @@
 {
-  "fecha": "Martes 8 de diciembre de 2026",
-  "actualizado": "18:59 h",
+  "fecha": "Miércoles 9 de diciembre de 2026",
+  "actualizado": "06:55 h",
   "dato": {
-    "cifra": "2.9%",
-    "texto": "fue la tasa de desocupación en el tercer trimestre de 2026, su nivel más alto desde 2024.",
-    "detalle": "1.8 millones de personas desocupadas; 33.1 millones en la informalidad (55% de la población ocupada)",
-    "fuente": "Inegi, ENOE tercer trimestre de 2026",
-    "enlace": "https://www.inegi.org.mx/programas/enoe/15ymas/"
+    "cifra": "3.88%",
+    "texto": "fue la inflación general anual en noviembre de 2026, su cuarto mes consecutivo al alza.",
+    "detalle": "Subyacente 3.65% (la más baja desde marzo de 2025); no subyacente 4.65%",
+    "fuente": "Inegi, INPC noviembre de 2026",
+    "enlace": "https://www.inegi.org.mx/temas/inpc/"
   },
   "indicadores": [
     {
@@ -31,11 +31,11 @@
       "nota": "2026-12-08-la-bolsa-mexicana-cede-0-14-y-cierra-en-70-871-puntos-carso-sube-y-gap"
     },
     {
-      "nombre": "Nasdaq",
-      "valor": "24,026",
-      "detalle": "Martes 8: +0.84%; rebote de las tecnológicas antes de la Fed",
+      "nombre": "Inflación anual",
+      "valor": "3.88%",
+      "detalle": "Noviembre (Inegi): cuarto mes al alza; electricidad +20.74% y jitomate +41.39% mensual",
       "tendencia": "sube",
-      "nota": "2026-12-08-wall-street-rebota-con-la-tecnologia-y-el-brent-vuelve-a-90-dolares-po"
+      "nota": "2026-12-09-inflacion-anual-sube-a-3-88-en-noviembre-cuarto-mes-al-alza-electricid"
     }
   ]
 }
