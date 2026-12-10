@@ -1,0 +1,22 @@
+{
+  "titulo": "El Brent baja a 89.70 dólares tras un aumento de inventarios en Estados Unidos",
+  "seccion": "economia",
+  "fecha": "2026-12-09T18:22",
+  "resumen": "El barril de Brent perdió 1.05 dólares el miércoles y el WTI cayó 0.28, a 82.01 dólares. Las reservas estadounidenses de crudo aumentaron 2.4 millones de barriles en la semana, según la Administración de Información de Energía, y las de gasolina 4.4 millones. Los riesgos para el suministro en el estrecho de Ormuz, donde continúan los ataques a buques, limitaron la baja.",
+  "cuerpo": "",
+  "imagen_tema": "pemex",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "IUX",
+      "enlace": "https://www.iux24.com/es/news/oil-prices-fall-as-larger-than-expected-us-inventories-offset-middle-east-supply-risks-20261209/"
+    },
+    {
+      "medio": "Infobae / EFE",
+      "enlace": "https://www.infobae.com/america/agencias/2026/12/09/el-petroleo-de-texas-baja-034-hasta-8201-dolares-tras-nuevo-aumento-de-las-reservas/"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}
