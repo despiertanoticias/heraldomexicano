@@ -1,6 +1,6 @@
 {
-  "fecha": "Jueves 10 de diciembre de 2026",
-  "actualizado": "18:55 h",
+  "fecha": "Viernes 11 de diciembre de 2026",
+  "actualizado": "06:40 h",
   "dato": {
     "cifra": "3.88%",
     "texto": "fue la inflación general anual en noviembre de 2026, su cuarto mes consecutivo al alza.",
@@ -18,10 +18,10 @@
     },
     {
       "nombre": "Petróleo Brent",
-      "valor": "89.70 USD",
-      "detalle": "Miércoles 9: baja 1.05 dólares por inventarios en EU; WTI cae 0.34% a 82.01",
-      "tendencia": "baja",
-      "nota": "2026-12-09-el-brent-baja-a-89-70-dolares-tras-un-aumento-de-inventarios-en-estado"
+      "valor": "89.79 USD",
+      "detalle": "Jueves 10: +0.10%; WTI baja 0.09% a 81.94 y ambos acumulan más de 5% de caída en diciembre",
+      "tendencia": "sube",
+      "nota": "2026-12-11-el-brent-cierra-en-89-79-dolares-el-crudo-acumula-mas-de-5-de-baja-en"
     },
     {
       "nombre": "S&P/BMV IPC",
