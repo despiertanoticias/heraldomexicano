@@ -1,0 +1,18 @@
+{
+  "titulo": "Bill Gates advierte que en 2027 podría haber ciberataques con inteligencia artificial cada semana",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-12T06:40",
+  "resumen": "El cofundador de Microsoft dijo en entrevista con CNBC que los ataques informáticos impulsados por IA podrían volverse semanales en 2027 y llevar al cierre de empresas. En una carta publicada en Gates Notes citó a ARTEX, un agente de IA que busca vulnerabilidades sin supervisión constante, y alertó sobre modelos abiertos a los que se les pueden retirar sus salvaguardas.",
+  "cuerpo": "",
+  "imagen_tema": "tech",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "El Imparcial",
+      "enlace": "https://elimparcial.com/tecnologia/2026/12/11/bill-gates-cofundador-de-microsoft-advierte-que-los-ciberataques-impulsados-por-inteligencia-artificial-podrian-ocurrir-todas-las-semanas-en-2027-y-provocar-el-cierre-de-empresas"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}
