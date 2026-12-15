@@ -1,6 +1,6 @@
 {
   "fecha": "Lunes 14 de diciembre de 2026",
-  "actualizado": "07:25 h",
+  "actualizado": "18:45 h",
   "dato": {
     "cifra": "3.88%",
     "texto": "fue la inflación general anual en noviembre de 2026, su cuarto mes consecutivo al alza.",
@@ -11,24 +11,24 @@
   "indicadores": [
     {
       "nombre": "Dólar (cierre)",
-      "valor": "$19.86",
-      "detalle": "Viernes 11: el peso gana 0.77% y vuelve debajo de los 20 por dólar",
+      "valor": "$19.81",
+      "detalle": "Lunes 14 (cierre Banxico): el peso gana 0.25% frente al 19.86 del viernes",
       "tendencia": "baja",
-      "nota": "2026-12-11-el-peso-se-recupera-0-77-y-cierra-en-19-86-por-dolar-tras-rebasar-los"
+      "nota": "2026-12-14-el-peso-cierra-en-19-81-por-dolar-y-gana-0-25-pese-a-la-falta-de-acuer"
     },
     {
       "nombre": "Petróleo Brent",
-      "valor": "84.77 USD",
-      "detalle": "Viernes 11: cae cerca de 6%; el WTI baja 5.8% a 77.20, mínimo desde agosto",
-      "tendencia": "baja",
-      "nota": "2026-12-11-el-petroleo-se-desploma-6-el-brent-cierra-en-84-77-dolares-y-el-wti-en"
+      "valor": "84.78 USD",
+      "detalle": "Lunes 14: sin cambios tras el desplome del viernes; el WTI sube 0.4% a 77.52",
+      "tendencia": "igual",
+      "nota": "2026-12-14-el-petroleo-se-estabiliza-tras-su-desplome-el-brent-cierra-en-84-78-do"
     },
     {
       "nombre": "S&P/BMV IPC",
-      "valor": "69,131.93",
-      "detalle": "Viernes 11: -0.53%; pierde 3.39% en la semana",
+      "valor": "68,462.61",
+      "detalle": "Lunes 14: -0.97%; tercera sesión consecutiva a la baja",
       "tendencia": "baja",
-      "nota": "2026-12-11-la-bolsa-mexicana-cae-0-53-a-69-131-puntos-y-pierde-3-39-en-la-semana"
+      "nota": "2026-12-14-la-bolsa-mexicana-cae-0-97-a-68-462-puntos-y-suma-tres-sesiones-a-la-b"
     },
     {
       "nombre": "Actividad industrial",
