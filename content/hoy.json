@@ -1,6 +1,6 @@
 {
   "fecha": "Martes 15 de diciembre de 2026",
-  "actualizado": "06:50 h",
+  "actualizado": "18:50 h",
   "dato": {
     "cifra": "3.88%",
     "texto": "fue la inflación general anual en noviembre de 2026, su cuarto mes consecutivo al alza.",
@@ -11,24 +11,24 @@
   "indicadores": [
     {
       "nombre": "Dólar (cierre)",
-      "valor": "$19.81",
-      "detalle": "Lunes 14 (cierre Banxico): el peso gana 0.25% frente al 19.86 del viernes",
-      "tendencia": "baja",
-      "nota": "2026-12-14-el-peso-cierra-en-19-81-por-dolar-y-gana-0-25-pese-a-la-falta-de-acuer"
+      "valor": "$19.89",
+      "detalle": "Martes 15 (cierre Banxico): el peso pierde 0.40% frente al 19.81 del lunes",
+      "tendencia": "sube",
+      "nota": "2026-12-15-el-peso-cierra-en-19-89-por-dolar-y-pierde-0-40-entre-la-amenaza-aranc"
     },
     {
       "nombre": "Petróleo Brent",
-      "valor": "84.78 USD",
-      "detalle": "Lunes 14: sin cambios tras el desplome del viernes; el WTI sube 0.4% a 77.52",
-      "tendencia": "igual",
-      "nota": "2026-12-14-el-petroleo-se-estabiliza-tras-su-desplome-el-brent-cierra-en-84-78-do"
+      "valor": "83.87 USD",
+      "detalle": "Martes 15: -1.05%; el WTI baja 0.64% a 77.02",
+      "tendencia": "baja",
+      "nota": "2026-12-15-el-brent-baja-1-a-cerca-de-83-9-dolares-pese-a-nuevos-petroleros-danad"
     },
     {
       "nombre": "S&P/BMV IPC",
-      "valor": "68,462.61",
-      "detalle": "Lunes 14: -0.97%; tercera sesión consecutiva a la baja",
+      "valor": "68,113.19",
+      "detalle": "Martes 15: -0.36%; cuarta sesión a la baja, mínimo desde el 15 de octubre",
       "tendencia": "baja",
-      "nota": "2026-12-14-la-bolsa-mexicana-cae-0-97-a-68-462-puntos-y-suma-tres-sesiones-a-la-b"
+      "nota": "2026-12-15-la-bolsa-mexicana-cae-0-36-a-68-113-puntos-su-cuarta-baja-seguida-y-su"
     },
     {
       "nombre": "Actividad industrial",
