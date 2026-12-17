@@ -1,0 +1,22 @@
+{
+  "titulo": "La Bolsa Mexicana cae 0.92% a 67,488 puntos y suma cinco sesiones a la baja",
+  "seccion": "economia",
+  "fecha": "2026-12-16T18:37",
+  "resumen": "El S&P/BMV IPC perdió 625 puntos y acumula una baja de 4.12% en 30 días. Las mayores caídas fueron de Orbia (-3.20%), Asur (-3.03%) y Volaris (-2.88%). En contraste, en Wall Street el S&P 500 subió 1.17%, impulsado por Micron y Nvidia.",
+  "cuerpo": "",
+  "imagen_tema": "bolsa",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Expansión",
+      "enlace": "https://expansion.mx/mercados/2026/12/16/dolar-cotiza-19-99-pesos-antes-decision-banco-de-mexico"
+    },
+    {
+      "medio": "Infobae (EFE)",
+      "enlace": "https://www.infobae.com/america/agencias/2026/12/16/la-bolsa-mexicana-pierde-1-y-se-ubica-en-las-67429-unidades/"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}
