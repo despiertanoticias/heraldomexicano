@@ -1,6 +1,6 @@
 {
-  "fecha": "Jueves 17 de diciembre de 2026",
-  "actualizado": "18:55 h",
+  "fecha": "Viernes 18 de diciembre de 2026",
+  "actualizado": "07:00 h",
   "dato": {
     "cifra": "3.88%",
     "texto": "fue la inflación general anual en noviembre de 2026, su cuarto mes consecutivo al alza.",
@@ -19,7 +19,7 @@
     {
       "nombre": "Petróleo Brent",
       "valor": "89.66 USD",
-      "detalle": "Jueves 17, durante la sesión: +4% por ataques a petroleros en Ormuz",
+      "detalle": "Cierre del jueves 17: +4% por ataques a petroleros en Ormuz",
       "tendencia": "sube",
       "nota": "2026-12-17-el-brent-sube-4-y-roza-los-90-dolares-por-nuevos-ataques-a-petroleros"
     },

@@ -1,0 +1,18 @@
+{
+  "titulo": "Google presenta Gemini Titanium, un modelo de IA dedicado a la ciberdefensa",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-18T06:38",
+  "resumen": "Según Google, en 48 horas de pruebas cinco investigadores hallaron con él más de 100 vulnerabilidades desconocidas. El acceso será restringido a socios aprobados, como operadores de infraestructura crítica y gobiernos aliados, y empresas como CrowdStrike y Palo Alto Networks ya lo probaron.",
+  "cuerpo": "",
+  "imagen_tema": "tech2",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Google",
+      "enlace": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}

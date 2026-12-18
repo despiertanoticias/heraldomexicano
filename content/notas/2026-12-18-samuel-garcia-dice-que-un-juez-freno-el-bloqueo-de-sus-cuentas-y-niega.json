@@ -1,0 +1,26 @@
+{
+  "titulo": "Samuel García dice que un juez frenó el bloqueo de sus cuentas y niega haber viajado a Texas",
+  "seccion": "politica",
+  "fecha": "2026-12-18T06:56",
+  "resumen": "El gobernador de Nuevo León afirmó que un juez de distrito le concedió una suspensión contra el bloqueo de sus cuentas ordenado por la UIF, pero solo leyó un fragmento de la resolución, sin mostrar el documento ni nombrar al juzgado. Según ese texto, el acto «debería dejar de surtir efectos de inmediato»; Hacienda sostiene que el bloqueo es una medida preventiva. García también desmintió versiones de que había salido a Texas: dijo que sigue trabajando en el estado.",
+  "cuerpo": "",
+  "imagen_tema": "palacio",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "El Financiero",
+      "enlace": "https://www.elfinanciero.com.mx/estados/2026/12/18/samuel-garcia-le-pone-freno-al-bloqueo-de-sus-cuentas-gana-suspension-judicial/"
+    },
+    {
+      "medio": "La Razón",
+      "enlace": "https://www.razon.com.mx/mexico/2026/12/17/samuel-garcia-asegura-que-obtuvo-amparo-contra-el-bloqueo-de-sus-cuentas-no-hay-liberacion-inmediata/"
+    },
+    {
+      "medio": "El Financiero",
+      "enlace": "https://www.elfinanciero.com.mx/estados/2026/12/17/samuel-garcia-niega-viaje-a-texas-luego-de-que-uif-congelara-sus-cuentas-ando-jalando-en-nuevo-leon/"
+    }
+  ],
+  "destacada": true,
+  "autor": "Redacción"
+}
