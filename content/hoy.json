@@ -1,6 +1,6 @@
 {
   "fecha": "Viernes 18 de diciembre de 2026",
-  "actualizado": "07:00 h",
+  "actualizado": "18:50 h",
   "dato": {
     "cifra": "3.88%",
     "texto": "fue la inflación general anual en noviembre de 2026, su cuarto mes consecutivo al alza.",
@@ -11,31 +11,31 @@
   "indicadores": [
     {
       "nombre": "Dólar (cierre)",
-      "valor": "$19.94",
-      "detalle": "Jueves 17: el peso gana 0.29% frente al 20.00 del miércoles",
-      "tendencia": "baja",
-      "nota": "2026-12-17-el-peso-cierra-en-19-94-por-dolar-y-gana-0-29-tras-la-decision-de-banx"
+      "valor": "$20.14",
+      "detalle": "Viernes 18: el peso pierde 0.97% frente al 19.94 del jueves; cae 1.39% en la semana",
+      "tendencia": "sube",
+      "nota": "2026-12-18-el-peso-cae-casi-1-y-cierra-en-20-14-por-dolar-su-peor-jornada-del-ano"
     },
     {
       "nombre": "Petróleo Brent",
-      "valor": "89.66 USD",
-      "detalle": "Cierre del jueves 17: +4% por ataques a petroleros en Ormuz",
+      "valor": "90.02 USD",
+      "detalle": "Viernes 18: +0.40%; gana más de 5 dólares en la semana por Ormuz",
       "tendencia": "sube",
-      "nota": "2026-12-17-el-brent-sube-4-y-roza-los-90-dolares-por-nuevos-ataques-a-petroleros"
+      "nota": "2026-12-18-el-brent-toca-los-90-dolares-y-gana-mas-de-5-dolares-en-la-semana-por"
     },
     {
       "nombre": "S&P/BMV IPC",
-      "valor": "68,198",
-      "detalle": "Jueves 17: +1.14%; corta racha de cinco sesiones a la baja",
+      "valor": "69,837",
+      "detalle": "Viernes 18: +2.4%; +1.02% en la semana y +8.6% en 2026",
       "tendencia": "sube",
-      "nota": "2026-12-17-la-bolsa-mexicana-sube-1-14-a-68-198-puntos-y-corta-una-racha-de-cinco"
+      "nota": "2026-12-18-la-bolsa-mexicana-sube-2-4-a-69-837-puntos-y-logra-su-primera-semana-p"
     },
     {
-      "nombre": "Tasa Banxico",
-      "valor": "6.25%",
-      "detalle": "Sin cambios en la última decisión de 2026; Heath votó por 6.5%",
-      "tendencia": "igual",
-      "nota": "2026-12-17-el-banxico-mantiene-la-tasa-en-6-25-en-su-ultima-decision-del-ano-jona"
+      "nombre": "Actividad económica (IOAE)",
+      "valor": "2.8%",
+      "detalle": "Estimación del Inegi para noviembre a tasa anual; -0.1% mensual",
+      "tendencia": "sube",
+      "nota": "2026-12-18-la-economia-mexicana-habria-crecido-2-8-anual-en-noviembre-estima-el-i"
     }
   ]
 }
