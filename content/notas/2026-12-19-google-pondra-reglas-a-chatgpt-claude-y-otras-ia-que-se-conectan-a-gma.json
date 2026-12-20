@@ -1,0 +1,18 @@
+{
+  "titulo": "Google pondrá reglas a ChatGPT, Claude y otras IA que se conectan a Gmail y Drive desde febrero de 2027",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-19T18:43",
+  "resumen": "A partir del 1 de febrero de 2027, las herramientas de IA de terceros que acceden a Gmail, Drive o Calendar deberán conectarse a través de los servidores MCP de Google, no podrán conservar índices o perfiles derivados de esos datos por más de 30 días ni usarlos para entrenar modelos competidores. Desde el 1 de abril de 2027 Google cobrará el uso de esos servidores por encima de 5,000 solicitudes diarias por proyecto, con tarifas de 0.10 a 0.50 dólares por cada mil solicitudes.",
+  "cuerpo": "",
+  "imagen_tema": "tech",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Infobae",
+      "enlace": "https://www.infobae.com/tecno/2026/12/19/que-cambiara-con-chatgpt-y-claude-en-gmail-y-drive-desde-el-1-de-febrero-de-2027-nuevas-reglas-de-google/"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}
