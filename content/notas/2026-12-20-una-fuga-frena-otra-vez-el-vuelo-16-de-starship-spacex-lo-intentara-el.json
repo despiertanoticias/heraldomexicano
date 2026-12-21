@@ -1,0 +1,22 @@
+{
+  "titulo": "Una fuga frena otra vez el vuelo 16 de Starship; SpaceX lo intentará el lunes",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-20T18:42",
+  "resumen": "La empresa canceló el despegue del domingo desde Texas por una fuga en el sistema de propelente de la plataforma durante la carga. La nueva ventana, de 75 minutos, abre el lunes 21 a las 15:00, hora del centro, con el martes como respaldo. SpaceX busca atrapar en la misma misión al propulsor y a la nave, lo que sería la primera recuperación completa de un cohete de clase orbital.",
+  "cuerpo": "",
+  "imagen_tema": "texas",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Drive Tesla",
+      "enlace": "https://driveteslacanada.ca/news/starship-flight-16-scrub-monday-retry/"
+    },
+    {
+      "medio": "Spaceflight Now",
+      "enlace": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}
