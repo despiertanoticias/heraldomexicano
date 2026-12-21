@@ -1,6 +1,6 @@
 {
-  "fecha": "Domingo 20 de diciembre de 2026",
-  "actualizado": "18:47 h",
+  "fecha": "Lunes 21 de diciembre de 2026",
+  "actualizado": "06:50 h",
   "dato": {
     "cifra": "3.88%",
     "texto": "fue la inflación general anual en noviembre de 2026, su cuarto mes consecutivo al alza.",
@@ -12,15 +12,15 @@
     {
       "nombre": "Dólar (cierre)",
       "valor": "$20.14",
-      "detalle": "Viernes 18: el peso pierde 0.97% frente al 19.94 del jueves; cae 1.39% en la semana",
+      "detalle": "Viernes 18: el peso pierde 0.97% en el día y 11.36% en lo que va del cuarto trimestre",
       "tendencia": "sube",
-      "nota": "2026-12-18-el-peso-cae-casi-1-y-cierra-en-20-14-por-dolar-su-peor-jornada-del-ano"
+      "nota": "2026-12-21-el-peso-pierde-11-36-en-el-cuarto-trimestre-su-tercera-mayor-caida-tri"
     },
     {
       "nombre": "Petróleo Brent",
-      "valor": "90.02 USD",
-      "detalle": "Viernes 18: +0.40%; gana más de 5 dólares en la semana por Ormuz",
-      "tendencia": "sube",
+      "valor": "89.87 USD",
+      "detalle": "Lunes 21, primeras operaciones: -0.17%, tras cerrar el viernes en 90.02",
+      "tendencia": "baja",
       "nota": "2026-12-18-el-brent-toca-los-90-dolares-y-gana-mas-de-5-dolares-en-la-semana-por"
     },
     {
@@ -31,11 +31,11 @@
       "nota": "2026-12-18-la-bolsa-mexicana-sube-2-4-a-69-837-puntos-y-logra-su-primera-semana-p"
     },
     {
-      "nombre": "Actividad económica (IOAE)",
-      "valor": "2.8%",
-      "detalle": "Estimación del Inegi para noviembre a tasa anual; -0.1% mensual",
+      "nombre": "Construcción (Inegi)",
+      "valor": "9.6%",
+      "detalle": "Variación anual del valor de producción en octubre; -2.7% mensual",
       "tendencia": "sube",
-      "nota": "2026-12-18-la-economia-mexicana-habria-crecido-2-8-anual-en-noviembre-estima-el-i"
+      "nota": "2026-12-21-la-construccion-cae-2-7-en-octubre-pero-crece-9-6-anual-impulsada-por"
     }
   ]
 }
