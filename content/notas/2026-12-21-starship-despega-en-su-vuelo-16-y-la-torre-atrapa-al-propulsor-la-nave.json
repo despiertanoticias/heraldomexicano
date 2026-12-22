@@ -1,0 +1,22 @@
+{
+  "titulo": "Starship despega en su vuelo 16 y la torre atrapa al propulsor; la nave intentará su captura el martes",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-21T18:42",
+  "resumen": "SpaceX lanzó este lunes el vuelo 16 de Starship desde Starbase, Texas, un día después de que una fuga de propelente frenara el intento del domingo. Unos seis minutos y medio después del despegue, la torre atrapó al propulsor Super Heavy, la primera captura de un propulsor de la versión 3. La nave alcanzó la órbita, desplegó 24 satélites Starlink y SpaceX prevé intentar atraparla el martes 22, solo si sus sistemas están en buen estado.",
+  "cuerpo": "",
+  "imagen_tema": "texas",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Teslarati",
+      "enlace": "https://www.teslarati.com/spacex-starship-flight-16-booster-catch/"
+    },
+    {
+      "medio": "SpacePolicyOnline",
+      "enlace": "https://spacepolicyonline.com/news/starship-flight-16-lifts-off-booster-returns-for-a-catch/"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}

@@ -1,6 +1,6 @@
 {
   "fecha": "Lunes 21 de diciembre de 2026",
-  "actualizado": "06:50 h",
+  "actualizado": "18:55 h",
   "dato": {
     "cifra": "3.88%",
     "texto": "fue la inflación general anual en noviembre de 2026, su cuarto mes consecutivo al alza.",
@@ -11,31 +11,31 @@
   "indicadores": [
     {
       "nombre": "Dólar (cierre)",
-      "valor": "$20.14",
-      "detalle": "Viernes 18: el peso pierde 0.97% en el día y 11.36% en lo que va del cuarto trimestre",
-      "tendencia": "sube",
-      "nota": "2026-12-21-el-peso-pierde-11-36-en-el-cuarto-trimestre-su-tercera-mayor-caida-tri"
+      "valor": "$19.94",
+      "detalle": "Lunes 21: el peso gana 0.9% frente al cierre previo de 20.12",
+      "tendencia": "baja",
+      "nota": "2026-12-21-el-peso-se-recupera-y-el-dolar-cierra-en-19-94-por-debajo-de-los-20-pe"
     },
     {
       "nombre": "Petróleo Brent",
-      "valor": "89.87 USD",
-      "detalle": "Lunes 21, primeras operaciones: -0.17%, tras cerrar el viernes en 90.02",
-      "tendencia": "baja",
+      "valor": "90.61 USD",
+      "detalle": "Lunes 21: +0.66% al cierre; el WTI de febrero sube a 81.64",
+      "tendencia": "sube",
       "nota": "2026-12-18-el-brent-toca-los-90-dolares-y-gana-mas-de-5-dolares-en-la-semana-por"
     },
     {
       "nombre": "S&P/BMV IPC",
-      "valor": "69,837",
-      "detalle": "Viernes 18: +2.4%; +1.02% en la semana y +8.6% en 2026",
-      "tendencia": "sube",
-      "nota": "2026-12-18-la-bolsa-mexicana-sube-2-4-a-69-837-puntos-y-logra-su-primera-semana-p"
+      "valor": "69,650",
+      "detalle": "Lunes 21: -0.27%; Chedraui y FEMSA, las mayores caídas",
+      "tendencia": "baja",
+      "nota": "2026-12-21-la-bolsa-mexicana-cae-0-27-a-69-650-puntos-chedraui-y-femsa-encabezan"
     },
     {
-      "nombre": "Construcción (Inegi)",
-      "valor": "9.6%",
-      "detalle": "Variación anual del valor de producción en octubre; -2.7% mensual",
-      "tendencia": "sube",
-      "nota": "2026-12-21-la-construccion-cae-2-7-en-octubre-pero-crece-9-6-anual-impulsada-por"
+      "nombre": "Canasta básica (Profeco)",
+      "valor": "$871",
+      "detalle": "Precio promedio de 24 productos en el centro y norte; meta federal: 910 pesos",
+      "tendencia": "igual",
+      "nota": "2026-12-21-la-canasta-basica-cuesta-en-promedio-871-pesos-chedraui-es-la-mas-bara"
     }
   ]
 }
