@@ -1,6 +1,6 @@
 {
   "fecha": "Martes 22 de diciembre de 2026",
-  "actualizado": "06:55 h",
+  "actualizado": "18:59 h",
   "dato": {
     "cifra": "3.88%",
     "texto": "fue la inflación general anual en noviembre de 2026, su cuarto mes consecutivo al alza.",
@@ -11,24 +11,24 @@
   "indicadores": [
     {
       "nombre": "Dólar (cierre)",
-      "valor": "$19.94",
-      "detalle": "Lunes 21: el peso gana 0.9% frente al cierre previo de 20.12",
-      "tendencia": "baja",
-      "nota": "2026-12-21-el-peso-se-recupera-y-el-dolar-cierra-en-19-94-por-debajo-de-los-20-pe"
+      "valor": "$19.95",
+      "detalle": "Martes 22: 19.9491 según Banxico; el peso cede 0.07%",
+      "tendencia": "sube",
+      "nota": "2026-12-22-la-bolsa-mexicana-sube-1-47-y-supera-los-70-mil-puntos-el-peso-cierra"
     },
     {
       "nombre": "Petróleo Brent",
-      "valor": "90.61 USD",
-      "detalle": "Lunes 21: +0.66% al cierre; el WTI de febrero sube a 81.64",
+      "valor": "93.90 USD",
+      "detalle": "Martes 22: +3.63% por ataques a buques; el WTI sube a 84.34",
       "tendencia": "sube",
-      "nota": "2026-12-18-el-brent-toca-los-90-dolares-y-gana-mas-de-5-dolares-en-la-semana-por"
+      "nota": "2026-12-22-el-brent-sube-3-6-y-cierra-en-93-90-dolares-por-ataques-a-buques-petro"
     },
     {
       "nombre": "S&P/BMV IPC",
-      "valor": "69,650",
-      "detalle": "Lunes 21: -0.27%; Chedraui y FEMSA, las mayores caídas",
-      "tendencia": "baja",
-      "nota": "2026-12-21-la-bolsa-mexicana-cae-0-27-a-69-650-puntos-chedraui-y-femsa-encabezan"
+      "valor": "70,671",
+      "detalle": "Martes 22: +1.47%; Grupo BMV, Gentera e Inbursa, las mayores alzas",
+      "tendencia": "sube",
+      "nota": "2026-12-22-la-bolsa-mexicana-sube-1-47-y-supera-los-70-mil-puntos-el-peso-cierra"
     },
     {
       "nombre": "Salario mínimo 2027",

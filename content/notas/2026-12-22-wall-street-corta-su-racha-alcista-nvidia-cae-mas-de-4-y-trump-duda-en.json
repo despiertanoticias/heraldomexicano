@@ -1,0 +1,22 @@
+{
+  "titulo": "Wall Street corta su racha alcista: Nvidia cae más de 4% y Trump duda en firmar la ley de chips",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-22T18:41",
+  "resumen": "El Nasdaq perdió 1.08% y el índice de semiconductores llegó a caer más de 5%, después de que S&P Global rebajó la calificación de Nvidia de AA a AA-. El Congreso de EU aprobó por unanimidad una ley que prohíbe licenciar a China chips avanzados como el Blackwell y vigila el acceso remoto vía nube; Trump dijo \"ya veremos, lo estoy revisando\" y no se comprometió a firmarla. AMD cayó más de 5% y Cadence más de 10%.",
+  "cuerpo": "",
+  "imagen_tema": "tech",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "El Tiempo Latino",
+      "enlace": "https://eltiempolatino.com/2026/12/22/mercados/ley-de-chips-corta-la-racha-de-wall-street-nasdaq-se-hunde-1-1-s-p-500-cede-0-4-y-dow-jones-cierra-casi-plano-0-04/"
+    },
+    {
+      "medio": "ABC News",
+      "enlace": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}
