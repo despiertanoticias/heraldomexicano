@@ -1,11 +1,11 @@
 {
-  "fecha": "Martes 22 de diciembre de 2026",
-  "actualizado": "18:59 h",
+  "fecha": "Miércoles 23 de diciembre de 2026",
+  "actualizado": "06:55 h",
   "dato": {
-    "cifra": "3.88%",
-    "texto": "fue la inflación general anual en noviembre de 2026, su cuarto mes consecutivo al alza.",
-    "detalle": "Subyacente 3.65% (la más baja desde marzo de 2025); no subyacente 4.65%",
-    "fuente": "Inegi, INPC noviembre de 2026",
+    "cifra": "4.68%",
+    "texto": "fue la inflación anual en la primera quincena de diciembre de 2026, la más alta desde octubre de 2024.",
+    "detalle": "Alza quincenal de 1.02%; subyacente 3.77% y no subyacente 7.76%, por frutas y verduras",
+    "fuente": "Inegi, INPC primera quincena de diciembre de 2026",
     "enlace": "https://www.inegi.org.mx/temas/inpc/"
   },
   "indicadores": [
@@ -31,11 +31,11 @@
       "nota": "2026-12-22-la-bolsa-mexicana-sube-1-47-y-supera-los-70-mil-puntos-el-peso-cierra"
     },
     {
-      "nombre": "Salario mínimo 2027",
-      "valor": "$348.12",
-      "detalle": "Diario, zona general (+10.5%); frontera norte 462.91 pesos. Publicado en el DOF, vigente desde el 1 de enero",
+      "nombre": "Mezcla mexicana",
+      "valor": "75.50 USD",
+      "detalle": "Martes 22: +3.48%, quinta alza seguida y máximo desde el 3 de diciembre",
       "tendencia": "sube",
-      "nota": "2026-12-22-es-oficial-el-salario-minimo-sera-de-348-12-pesos-diarios-desde-el-1-d"
+      "nota": "2026-12-23-la-mezcla-mexicana-de-petroleo-sube-3-48-a-75-50-dolares-su-maximo-en"
     }
   ]
 }

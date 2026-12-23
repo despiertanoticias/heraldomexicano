@@ -1,0 +1,22 @@
+{
+  "titulo": "El frente frío 14 deja heladas de hasta -15 grados en la sierra del norte y un evento de Norte en el Golfo",
+  "seccion": "nacional",
+  "fecha": "2026-12-23T06:49",
+  "resumen": "El Servicio Meteorológico Nacional prevé mínimas de entre -15 y -10 grados en las sierras de Sonora, Chihuahua y Durango, y de -5 a 0 grados en Coahuila, Nuevo León, Zacatecas y el Estado de México. El frente avanza hacia el noreste y el Golfo con rachas de hasta 90 km/h en Tamaulipas, lluvias en Hidalgo, Puebla, Veracruz y Oaxaca, y vientos de 40 a 60 km/h en la capital.",
+  "cuerpo": "",
+  "imagen_tema": "lluvia",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "N+",
+      "enlace": "https://www.nmas.com.mx/clima/segunda-tormenta-invernal-2026-mexico-temperaturas-menos-15-grados-y-nieve-estados-navidad/"
+    },
+    {
+      "medio": "Infobae",
+      "enlace": "https://www.infobae.com/mexico/2026/12/23/en-vivo-clima-mexico-hoy-miercoles-23-de-diciembre-frente-frio-14-y-tormenta-invernal-provocaran-heladas-y-fuertes-vientos/"
+    }
+  ],
+  "destacada": true,
+  "autor": "Redacción"
+}
