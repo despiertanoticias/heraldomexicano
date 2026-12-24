@@ -1,6 +1,6 @@
 {
   "fecha": "Miércoles 23 de diciembre de 2026",
-  "actualizado": "06:55 h",
+  "actualizado": "18:40 h",
   "dato": {
     "cifra": "4.68%",
     "texto": "fue la inflación anual en la primera quincena de diciembre de 2026, la más alta desde octubre de 2024.",
@@ -11,24 +11,24 @@
   "indicadores": [
     {
       "nombre": "Dólar (cierre)",
-      "valor": "$19.95",
-      "detalle": "Martes 22: 19.9491 según Banxico; el peso cede 0.07%",
-      "tendencia": "sube",
-      "nota": "2026-12-22-la-bolsa-mexicana-sube-1-47-y-supera-los-70-mil-puntos-el-peso-cierra"
+      "valor": "$19.88",
+      "detalle": "Miércoles 23: el peso gana 0.35% (cierre Banxico); llegó a 20.10 en la sesión",
+      "tendencia": "baja",
+      "nota": "2026-12-23-el-peso-se-recupera-y-cierra-en-19-88-por-dolar-la-bolsa-mexicana-sube"
     },
     {
       "nombre": "Petróleo Brent",
-      "valor": "93.90 USD",
-      "detalle": "Martes 22: +3.63% por ataques a buques; el WTI sube a 84.34",
-      "tendencia": "sube",
-      "nota": "2026-12-22-el-brent-sube-3-6-y-cierra-en-93-90-dolares-por-ataques-a-buques-petro"
+      "valor": "90.65 USD",
+      "detalle": "Miércoles 23: −3.46% tras dichos de Trump sobre Irán; el WTI, cerca de 82",
+      "tendencia": "baja",
+      "nota": "2026-12-23-el-brent-cae-3-46-a-90-65-dolares-tras-decir-trump-que-no-hay-un-plan"
     },
     {
       "nombre": "S&P/BMV IPC",
-      "valor": "70,671",
-      "detalle": "Martes 22: +1.47%; Grupo BMV, Gentera e Inbursa, las mayores alzas",
+      "valor": "70,771",
+      "detalle": "Miércoles 23: +0.14%; Autlán, Kuo y Gicsa, las mayores alzas",
       "tendencia": "sube",
-      "nota": "2026-12-22-la-bolsa-mexicana-sube-1-47-y-supera-los-70-mil-puntos-el-peso-cierra"
+      "nota": "2026-12-23-el-peso-se-recupera-y-cierra-en-19-88-por-dolar-la-bolsa-mexicana-sube"
     },
     {
       "nombre": "Mezcla mexicana",
