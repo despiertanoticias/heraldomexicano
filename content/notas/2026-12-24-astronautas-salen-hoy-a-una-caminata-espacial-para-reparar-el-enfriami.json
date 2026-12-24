@@ -1,0 +1,18 @@
+{
+  "titulo": "Astronautas salen hoy a una caminata espacial para reparar el enfriamiento de la Estación Espacial",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-24T06:35",
+  "resumen": "Anil Menon, de la NASA, y Joshua Kutryk, de la agencia canadiense, realizarán este 24 de diciembre una caminata para cambiar una bomba dañada en uno de los dos circuitos de enfriamiento externos de la estación, que se apagó el 21 de diciembre. La NASA dijo que la tripulación está a salvo; hay otra salida prevista para el sábado 26.",
+  "cuerpo": "",
+  "imagen_tema": "tech",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "NASA",
+      "enlace": "https://nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}
