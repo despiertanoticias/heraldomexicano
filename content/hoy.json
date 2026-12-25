@@ -1,6 +1,6 @@
 {
-  "fecha": "Jueves 24 de diciembre de 2026",
-  "actualizado": "18:58 h",
+  "fecha": "Viernes 25 de diciembre de 2026",
+  "actualizado": "06:55 h",
   "dato": {
     "cifra": "4.68%",
     "texto": "fue la inflación anual en la primera quincena de diciembre de 2026, la más alta desde octubre de 2024.",
@@ -32,10 +32,10 @@
     },
     {
       "nombre": "Mezcla mexicana",
-      "valor": "75.50 USD",
-      "detalle": "Martes 22: +3.48%, quinta alza seguida y máximo desde el 3 de diciembre",
-      "tendencia": "sube",
-      "nota": "2026-12-23-la-mezcla-mexicana-de-petroleo-sube-3-48-a-75-50-dolares-su-maximo-en"
+      "valor": "72.40 USD",
+      "detalle": "Jueves 24: cierre según datos diarios de Pemex; el martes 22 estaba en 75.50",
+      "tendencia": "baja",
+      "nota": "2026-12-25-la-mezcla-mexicana-de-petroleo-cierra-la-nochebuena-en-72-40-dolares-p"
     }
   ]
 }
