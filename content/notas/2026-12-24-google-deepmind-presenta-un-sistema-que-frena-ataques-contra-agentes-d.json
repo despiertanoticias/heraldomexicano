@@ -1,0 +1,18 @@
+{
+  "titulo": "Google DeepMind presenta un sistema que frena ataques contra agentes de IA antes de que actúen",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-24T18:39",
+  "resumen": "Google DeepMind dio a conocer un sistema de seguridad que revisa las acciones que un agente de inteligencia artificial planea ejecutar y, según el riesgo, las permite, las bloquea o pide autorización. En sus primeras pruebas redujo hasta cuatro veces los ataques exitosos frente a supervisores basados solo en IA. Ya se usa de forma interna y se extenderá a Google Antigravity y a la ejecución de código en Gemini.",
+  "cuerpo": "",
+  "imagen_tema": "tech",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Semana",
+      "enlace": "https://www.semana.com/tecnologia/articulo/google-desarrolla-una-ia-capaz-de-bloquear-ciberataques-antes-de-que-logren-afectar-a-otros-agentes-inteligentes/202620/"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}
