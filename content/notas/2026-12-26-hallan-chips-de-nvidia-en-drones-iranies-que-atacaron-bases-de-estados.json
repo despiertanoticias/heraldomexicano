@@ -1,0 +1,22 @@
+{
+  "titulo": "Hallan chips de Nvidia en drones iraníes que atacaron bases de Estados Unidos",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-26T06:27",
+  "resumen": "Agencias de inteligencia de EU encontraron procesadores Nvidia Jetson Orin y Jetson Thor en drones fabricados en Irán que atacaron instalaciones militares estadounidenses en Medio Oriente en los últimos seis meses, según The New York Times. Los chips habrían llegado mediante intermediarios en el sudeste asiático y China. Nvidia dijo que se opone al uso de sus productos por militares adversarios y que no puede rastrear reventas.",
+  "cuerpo": "",
+  "imagen_tema": "tech",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "The Next Web",
+      "enlace": "https://thenextweb.com/news/nvidia-chips-iranian-drones-us-forces-nyt"
+    },
+    {
+      "medio": "Infobae",
+      "enlace": "https://www.infobae.com/tecno/2026/12/26/hallan-chips-de-nvidia-en-drones-iranies-que-atacaron-a-estados-unidos/"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}

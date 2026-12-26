@@ -1,6 +1,6 @@
 {
-  "fecha": "Viernes 25 de diciembre de 2026",
-  "actualizado": "18:55 h",
+  "fecha": "Sábado 26 de diciembre de 2026",
+  "actualizado": "06:50 h",
   "dato": {
     "cifra": "4.68%",
     "texto": "fue la inflación anual en la primera quincena de diciembre de 2026, la más alta desde octubre de 2024.",
@@ -25,10 +25,9 @@
     },
     {
       "nombre": "S&P/BMV IPC",
-      "valor": "70,771",
-      "detalle": "Miércoles 23: +0.14%; Autlán, Kuo y Gicsa, las mayores alzas",
-      "tendencia": "sube",
-      "nota": "2026-12-23-el-peso-se-recupera-y-cierra-en-19-88-por-dolar-la-bolsa-mexicana-sube"
+      "valor": "70,821",
+      "detalle": "Jueves 24: +0.07%; Liverpool sube 1.99% y Alpek cae 1.16%",
+      "tendencia": "sube"
     },
     {
       "nombre": "Mezcla mexicana",

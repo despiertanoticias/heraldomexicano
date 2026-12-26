@@ -1,0 +1,22 @@
+{
+  "titulo": "Wall Street cierra la Nochebuena con récords: el Dow supera los 50,500 puntos",
+  "seccion": "economia",
+  "fecha": "2026-12-26T06:36",
+  "resumen": "En la sesión recortada del jueves 24 de diciembre, el Dow Jones subió 0.9% a 50,539.15 puntos y el S&P 500 avanzó 0.7% a 7,430.93, ambos en máximos históricos. El Nasdaq ganó 0.6% a 25,187.15 y el Russell 2000, 0.5%. Los mercados de Estados Unidos y México no operaron el 25 de diciembre y reabren el lunes.",
+  "cuerpo": "",
+  "imagen_tema": "bolsa",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "AP vía La Nación",
+      "enlace": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12242026-nid24122026/"
+    },
+    {
+      "medio": "Seeking Alpha",
+      "enlace": "https://seekingalpha.com/news/4535076-wall-street-dow-sp500-nasdaq"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}
